@@ -1,0 +1,22 @@
+requires = ["hatchling"]
+build-backend = "hatchling.build
+
+[project]
+name = "lynxcrawl"
+version = "1.0"
+description = "crawler web canggih yang amat sangat gokil"
+readme = "README.md"
+requires-python = ">3.12"
+license = "MIT"
+authors = [
+    {name = "Ahmad Hafizh"}
+]
+
+dependencies = []
+
+[project.scripts]
+lynxcrawl = "lynxcrawl.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lynxcrawl]
+
